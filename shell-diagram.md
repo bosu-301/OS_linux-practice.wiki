@@ -1,0 +1,1 @@
+![](https://github.com/bosu-301/OS_linux-practice/diagram.jpg.jpg)
