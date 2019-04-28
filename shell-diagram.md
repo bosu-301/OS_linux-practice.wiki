@@ -1,1 +1,1 @@
-![](https://github.com/bosu-301/OS_linux-practice/blob/master/diagram.jpg.jpg?raw=true)
+![](https://github.com/bosu-301/OS_linux-practice/blob/master/diagram.jpg?raw=true)
